@@ -26,7 +26,7 @@ int main(){
         cout<<endl;
     }
 
-    // triangle pattern
+    // // triangle pattern
     
     int n=4;
     for(int i=0;i<n;i++){
